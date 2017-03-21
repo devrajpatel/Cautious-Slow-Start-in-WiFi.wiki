@@ -5,3 +5,7 @@
 * Understand the concept of Slow Start in TCP.
 * Identify the existing implementation of Slow Start in ns-3 .
 
+### Week 2 (March 15-22, 2017)
+* Studied and understand the implementation of Slow Start in TcpNewReno.
+* Explored the modifications implemented in TcpHtcp, TcpHighSpeed, TcpBic and TcpHybla.
+* Understand the Slow Start implementation in TcpIllinois, TcpScalable, TcpVegas and TcpVeno.
