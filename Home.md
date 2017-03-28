@@ -9,3 +9,7 @@
 * Studied and understand the implementation of Slow Start in TcpNewReno.
 * Explored the modifications implemented in TcpHtcp, TcpHighSpeed, TcpBic and TcpHybla.
 * Understand the Slow Start implementation in TcpIllinois, TcpScalable, TcpVegas and TcpVeno.
+
+### Week 3 (March 23-30, 2017)
+* Cloned the repository for Cautious Slow Start (CSS) and compiled in the system.
+* Created and merged the wireless topology (dumbbell) in ns-3.26 for evaluation of CSS. 
