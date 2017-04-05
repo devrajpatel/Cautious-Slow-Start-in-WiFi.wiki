@@ -13,3 +13,8 @@
 ### Week 3 (March 23-30, 2017)
 * Cloned the repository for Cautious Slow Start (CSS) and compiled in the system.
 * Created and merged the wireless topology (dumbbell) in ns-3.26 for evaluation of CSS. 
+
+### Week 4 (March 31-07, 2017)
+* Calculated throughput of TCP with Slow Start and Cautious Slow Start algorithm.
+* Compared the Goodput obtained on using both scenarios.
+* Evaluated the throughput of Cautious Slow Start in point to point wifi link and random mobility position.
